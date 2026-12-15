@@ -259,6 +259,71 @@ a:hover {
   letter-spacing: -0.03em;
 }
 
+#content,
+#work,
+#about,
+#contact,
+.project-head {
+  scroll-margin-top: calc(var(--header) + 0.5rem);
+}
+
+.nav a[aria-current="true"] {
+  color: var(--rust);
+}
+
+.portfolio-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.7rem;
+  margin: 0 0 1.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.portfolio-tabs button {
+  margin: 0 0 -1px;
+  padding: 0.35rem 0 0.85rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.92rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.portfolio-tabs button[aria-selected="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--rust);
+}
+
+.portfolio-tabs button:hover {
+  color: var(--ink);
+}
+
+.js .portfolio-panel {
+  display: none;
+}
+
+.js .portfolio-panel.is-active {
+  display: block;
+}
+
+.panel-intro {
+  max-width: 40rem;
+  margin: 0 0 2.2rem;
+}
+
+.panel-intro p {
+  margin: 0.55rem 0 0;
+}
+
+.panel-intro .quiet {
+  color: var(--muted);
+  font-style: italic;
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
