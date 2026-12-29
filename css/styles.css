@@ -192,6 +192,26 @@ a:hover {
   padding: 5.25rem 0 4.5rem;
 }
 
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(180px, 280px);
+  gap: 2rem 3rem;
+  align-items: end;
+}
+
+.about-photo {
+  margin: 0;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+}
+
+.about-photo figcaption {
+  color: rgba(255, 255, 255, 0.82);
+}
+
 .about a {
   color: #fff;
 }
@@ -480,6 +500,10 @@ a:hover {
   margin: 2.75rem 0 1rem;
 }
 
+.stack > .copy {
+  max-width: 38rem;
+}
+
 .split,
 .pair,
 .trio,
@@ -706,6 +730,7 @@ figcaption,
 
 @media (max-width: 800px) {
   .hero-grid,
+  .about-layout,
   .process,
   .split,
   .pair,
